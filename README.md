@@ -4,8 +4,8 @@ A sample risk register for practice. All data is fictional.
 
 ## Scoring
 
-Score = Likelihood (1-5) x Impact (1-5)
-High: 15-25 | Medium: 8-14 | Low: 1-7
+Score = Likelihood (1-5) x Impact (1-5)                                                                                       
+ High: 15-25 | Medium: 8-14 | Low: 1-7
 
 ## Risk Register
 
